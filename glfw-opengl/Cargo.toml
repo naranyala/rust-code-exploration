@@ -1,0 +1,8 @@
+[package]
+name = "glfw-opengl"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+glfw = "0.60.0"
+x11 = "2.21.0"
